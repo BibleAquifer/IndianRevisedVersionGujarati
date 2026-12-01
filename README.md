@@ -1,12 +1,12 @@
-# _Indian Revised Version - Gujarati_ Aquifer Resource
+# _Indian Revised Version (Gujarati)_ Aquifer Resource
 
 This repository (`IndianRevisedVersionGujarati`) contains an Aquifer Bible resource with resource-level metadata and content files in USFM and USX formats.
 
 ## License
 
-_Indian Revised Version - Gujarati_ © 2019 [Door43](https://git.door43.org/Door43-Catalog/gu_irv/releases/tag/v4)
+_Indian Revised Version (Gujarati)_ © 2019 [Bridge Connectivity Solutions Pvt. Ltd.](https://open.bible/bibles/%E0%AA%87%E0%AA%A8%E0%AA%A1%E0%AA%AF%E0%AA%A8-%E0%AA%B0%E0%AA%B5%E0%AA%87%E0%AA%9D%E0%AA%A1-%E0%AA%B5%E0%AA%B0%E0%AA%9D%E0%AA%A8-%E0%AA%97%E0%AA%9C%E0%AA%B0%E0%AA%A4-2019)
 
-This resource is licensed under the [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) license.
+This resource is licensed under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) license.
 
 ## Structure
 
