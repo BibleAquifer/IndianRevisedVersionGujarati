@@ -6,7 +6,7 @@
 "aquifer_name": "Indian Revised Version (Gujarati)",
 "version": "1.0.2",
 "collection_title": "Indian Revised Version (Gujarati)",
-"short_name": "IRV",
+"short_name": "IRVGuj",
 "license_info": {
 "licenses": [
 {
@@ -41,7 +41,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-12-04T07:04:57.822340"
+"dateCreated": "2026-12-04T07:31:37.430175"
 },
 "idAuthorities": {
 "aquifer": {
@@ -55,7 +55,7 @@
 "primary": {
 "aquifer": {
 "IndianRevisedVersionGujarati": {
-"timestamp": "2026-12-04T07:04:57.822340"
+"timestamp": "2026-12-04T07:31:37.430175"
 }
 }
 },
@@ -64,7 +64,7 @@
 "en": "Indian Revised Version (Gujarati)"
 },
 "abbreviation": {
-"gu": "IRV"
+"gu": "IRVGuj"
 }
 },
 "languages": [
@@ -1629,7 +1629,7 @@
 },
 "json/02.content.json": {
 "mimeType": "text/json",
-"size": 699581,
+"size": 698370,
 "scope": {
 "EXO": [
 "Exodus 1:1",
@@ -2850,7 +2850,7 @@
 },
 "json/03.content.json": {
 "mimeType": "text/json",
-"size": 495136,
+"size": 494914,
 "scope": {
 "LEV": [
 "Leviticus 1:1",
@@ -3717,7 +3717,7 @@
 },
 "json/04.content.json": {
 "mimeType": "text/json",
-"size": 704275,
+"size": 704059,
 "scope": {
 "NUM": [
 "Numbers 1:1",
@@ -5013,7 +5013,7 @@
 },
 "json/05.content.json": {
 "mimeType": "text/json",
-"size": 582683,
+"size": 582228,
 "scope": {
 "DEU": [
 "Deuteronomy 1:1",
@@ -8183,7 +8183,7 @@
 },
 "json/10.content.json": {
 "mimeType": "text/json",
-"size": 434401,
+"size": 434196,
 "scope": {
 "2SA": [
 "2 Samuel 1:1",
@@ -8886,7 +8886,7 @@
 },
 "json/11.content.json": {
 "mimeType": "text/json",
-"size": 507716,
+"size": 507093,
 "scope": {
 "1KI": [
 "1 Kings 1:1",
@@ -9710,7 +9710,7 @@
 },
 "json/12.content.json": {
 "mimeType": "text/json",
-"size": 470202,
+"size": 469212,
 "scope": {
 "2KI": [
 "2 Kings 1:1",
@@ -10437,7 +10437,7 @@
 },
 "json/13.content.json": {
 "mimeType": "text/json",
-"size": 496627,
+"size": 496222,
 "scope": {
 "1CH": [
 "1 Chronicles 1:1",
@@ -11387,7 +11387,7 @@
 },
 "json/14.content.json": {
 "mimeType": "text/json",
-"size": 543639,
+"size": 542303,
 "scope": {
 "2CH": [
 "2 Chronicles 1:1",
@@ -12505,7 +12505,7 @@
 },
 "json/16.content.json": {
 "mimeType": "text/json",
-"size": 235273,
+"size": 235239,
 "scope": {
 "NEH": [
 "Nehemiah 1:1",
@@ -14172,7 +14172,7 @@
 },
 "json/19.content.json": {
 "mimeType": "text/json",
-"size": 1227861,
+"size": 1227778,
 "scope": {
 "PSA": [
 "Psalms 1:1",
@@ -18033,7 +18033,7 @@
 },
 "json/23.content.json": {
 "mimeType": "text/json",
-"size": 770021,
+"size": 769931,
 "scope": {
 "ISA": [
 "Isaiah 1:1",
@@ -19333,7 +19333,7 @@
 },
 "json/24.content.json": {
 "mimeType": "text/json",
-"size": 859392,
+"size": 859182,
 "scope": {
 "JER": [
 "Jeremiah 1:1",
@@ -20867,7 +20867,7 @@
 },
 "json/26.content.json": {
 "mimeType": "text/json",
-"size": 767174,
+"size": 767085,
 "scope": {
 "EZK": [
 "Ezekiel 1:1",
@@ -23659,7 +23659,7 @@
 },
 "json/40.content.json": {
 "mimeType": "text/json",
-"size": 572724,
+"size": 565054,
 "scope": {
 "MAT": [
 "Matthew 1:1",
@@ -24738,7 +24738,7 @@
 },
 "json/41.content.json": {
 "mimeType": "text/json",
-"size": 358232,
+"size": 352404,
 "scope": {
 "MRK": [
 "Mark 1:1",
@@ -25424,7 +25424,7 @@
 },
 "json/42.content.json": {
 "mimeType": "text/json",
-"size": 615882,
+"size": 608344,
 "scope": {
 "LUK": [
 "Luke 1:1",
@@ -26583,7 +26583,7 @@
 },
 "json/43.content.json": {
 "mimeType": "text/json",
-"size": 467859,
+"size": 465840,
 "scope": {
 "JHN": [
 "John 1:1",
@@ -27470,7 +27470,7 @@
 },
 "json/44.content.json": {
 "mimeType": "text/json",
-"size": 565512,
+"size": 565358,
 "scope": {
 "ACT": [
 "Acts 1:1",
@@ -28926,7 +28926,7 @@
 },
 "json/46.content.json": {
 "mimeType": "text/json",
-"size": 235836,
+"size": 235707,
 "scope": {
 "1CO": [
 "1 Corinthians 1:1",
@@ -32786,7 +32786,7 @@
 },
 "md/19.content.md": {
 "mimeType": "text/markdown",
-"size": 664545,
+"size": 664462,
 "scope": {
 "PSA": []
 }
@@ -32842,28 +32842,28 @@
 },
 "md/41.content.md": {
 "mimeType": "text/markdown",
-"size": 210640,
+"size": 204520,
 "scope": {
 "MRK": []
 }
 },
 "md/14.content.md": {
 "mimeType": "text/markdown",
-"size": 364303,
+"size": 362909,
 "scope": {
 "2CH": []
 }
 },
 "md/46.content.md": {
 "mimeType": "text/markdown",
-"size": 140736,
+"size": 140601,
 "scope": {
 "1CO": []
 }
 },
 "md/13.content.md": {
 "mimeType": "text/markdown",
-"size": 291006,
+"size": 290581,
 "scope": {
 "1CH": []
 }
@@ -32898,14 +32898,14 @@
 },
 "md/23.content.md": {
 "mimeType": "text/markdown",
-"size": 487701,
+"size": 487607,
 "scope": {
 "ISA": []
 }
 },
 "md/24.content.md": {
 "mimeType": "text/markdown",
-"size": 561317,
+"size": 561097,
 "scope": {
 "JER": []
 }
@@ -32961,7 +32961,7 @@
 },
 "md/12.content.md": {
 "mimeType": "text/markdown",
-"size": 313417,
+"size": 312379,
 "scope": {
 "2KI": []
 }
@@ -32982,14 +32982,14 @@
 },
 "md/40.content.md": {
 "mimeType": "text/markdown",
-"size": 339131,
+"size": 331103,
 "scope": {
 "MAT": []
 }
 },
 "md/26.content.md": {
 "mimeType": "text/markdown",
-"size": 489002,
+"size": 488909,
 "scope": {
 "EZK": []
 }
@@ -33038,7 +33038,7 @@
 },
 "md/05.content.md": {
 "mimeType": "text/markdown",
-"size": 373292,
+"size": 372817,
 "scope": {
 "DEU": []
 }
@@ -33052,14 +33052,14 @@
 },
 "md/02.content.md": {
 "mimeType": "text/markdown",
-"size": 434595,
+"size": 433330,
 "scope": {
 "EXO": []
 }
 },
 "md/42.content.md": {
 "mimeType": "text/markdown",
-"size": 364762,
+"size": 356872,
 "scope": {
 "LUK": []
 }
@@ -33080,7 +33080,7 @@
 },
 "md/10.content.md": {
 "mimeType": "text/markdown",
-"size": 282845,
+"size": 282630,
 "scope": {
 "2SA": []
 }
@@ -33122,35 +33122,35 @@
 },
 "md/11.content.md": {
 "mimeType": "text/markdown",
-"size": 329678,
+"size": 329025,
 "scope": {
 "1KI": []
 }
 },
 "md/44.content.md": {
 "mimeType": "text/markdown",
-"size": 345585,
+"size": 345423,
 "scope": {
 "ACT": []
 }
 },
 "md/16.content.md": {
 "mimeType": "text/markdown",
-"size": 146975,
+"size": 146939,
 "scope": {
 "NEH": []
 }
 },
 "md/43.content.md": {
 "mimeType": "text/markdown",
-"size": 276049,
+"size": 273936,
 "scope": {
 "JHN": []
 }
 },
 "md/03.content.md": {
 "mimeType": "text/markdown",
-"size": 307624,
+"size": 307390,
 "scope": {
 "LEV": []
 }
@@ -33164,7 +33164,7 @@
 },
 "md/04.content.md": {
 "mimeType": "text/markdown",
-"size": 422833,
+"size": 422607,
 "scope": {
 "NUM": []
 }
@@ -33227,28 +33227,28 @@
 },
 "docx/02.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 123837,
+"size": 123243,
 "scope": {
 "EXO": []
 }
 },
 "docx/03.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 93584,
+"size": 93485,
 "scope": {
 "LEV": []
 }
 },
 "docx/04.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 114322,
+"size": 114164,
 "scope": {
 "NUM": []
 }
 },
 "docx/05.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 112862,
+"size": 112562,
 "scope": {
 "DEU": []
 }
@@ -33283,35 +33283,35 @@
 },
 "docx/10.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 97662,
+"size": 97516,
 "scope": {
 "2SA": []
 }
 },
 "docx/11.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 103439,
+"size": 103108,
 "scope": {
 "1KI": []
 }
 },
 "docx/12.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 98919,
+"size": 98473,
 "scope": {
 "2KI": []
 }
 },
 "docx/13.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 96894,
+"size": 96641,
 "scope": {
 "1CH": []
 }
 },
 "docx/14.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 111733,
+"size": 111072,
 "scope": {
 "2CH": []
 }
@@ -33325,7 +33325,7 @@
 },
 "docx/16.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 71414,
+"size": 71382,
 "scope": {
 "NEH": []
 }
@@ -33346,7 +33346,7 @@
 },
 "docx/19.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 173174,
+"size": 173171,
 "scope": {
 "PSA": []
 }
@@ -33374,14 +33374,14 @@
 },
 "docx/23.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 144312,
+"size": 144244,
 "scope": {
 "ISA": []
 }
 },
 "docx/24.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 152098,
+"size": 151969,
 "scope": {
 "JER": []
 }
@@ -33395,7 +33395,7 @@
 },
 "docx/26.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 129838,
+"size": 129778,
 "scope": {
 "EZK": []
 }
@@ -33493,35 +33493,35 @@
 },
 "docx/40.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 108896,
+"size": 106099,
 "scope": {
 "MAT": []
 }
 },
 "docx/41.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 85145,
+"size": 83134,
 "scope": {
 "MRK": []
 }
 },
 "docx/42.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 116453,
+"size": 113772,
 "scope": {
 "LUK": []
 }
 },
 "docx/43.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 92844,
+"size": 92051,
 "scope": {
 "JHN": []
 }
 },
 "docx/44.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 111982,
+"size": 111843,
 "scope": {
 "ACT": []
 }
@@ -33535,7 +33535,7 @@
 },
 "docx/46.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 69472,
+"size": 69389,
 "scope": {
 "1CO": []
 }
@@ -33689,28 +33689,28 @@
 },
 "pdf/02.content.pdf": {
 "mimeType": "application/pdf",
-"size": 2196357,
+"size": 2188519,
 "scope": {
 "EXO": []
 }
 },
 "pdf/03.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1521862,
+"size": 1518973,
 "scope": {
 "LEV": []
 }
 },
 "pdf/04.content.pdf": {
 "mimeType": "application/pdf",
-"size": 2098264,
+"size": 2096813,
 "scope": {
 "NUM": []
 }
 },
 "pdf/05.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1864750,
+"size": 1863783,
 "scope": {
 "DEU": []
 }
@@ -33745,35 +33745,35 @@
 },
 "pdf/10.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1413500,
+"size": 1412422,
 "scope": {
 "2SA": []
 }
 },
 "pdf/11.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1620557,
+"size": 1620811,
 "scope": {
 "1KI": []
 }
 },
 "pdf/12.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1514647,
+"size": 1508410,
 "scope": {
 "2KI": []
 }
 },
 "pdf/13.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1406974,
+"size": 1411917,
 "scope": {
 "1CH": []
 }
 },
 "pdf/14.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1721862,
+"size": 1710904,
 "scope": {
 "2CH": []
 }
@@ -33787,7 +33787,7 @@
 },
 "pdf/16.content.pdf": {
 "mimeType": "application/pdf",
-"size": 721558,
+"size": 721141,
 "scope": {
 "NEH": []
 }
@@ -33808,7 +33808,7 @@
 },
 "pdf/19.content.pdf": {
 "mimeType": "application/pdf",
-"size": 3611813,
+"size": 3611438,
 "scope": {
 "PSA": []
 }
@@ -33836,14 +33836,14 @@
 },
 "pdf/23.content.pdf": {
 "mimeType": "application/pdf",
-"size": 2525669,
+"size": 2525176,
 "scope": {
 "ISA": []
 }
 },
 "pdf/24.content.pdf": {
 "mimeType": "application/pdf",
-"size": 2858833,
+"size": 2860244,
 "scope": {
 "JER": []
 }
@@ -33857,7 +33857,7 @@
 },
 "pdf/26.content.pdf": {
 "mimeType": "application/pdf",
-"size": 2461230,
+"size": 2460611,
 "scope": {
 "EZK": []
 }
@@ -33955,35 +33955,35 @@
 },
 "pdf/40.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1781099,
+"size": 1751584,
 "scope": {
 "MAT": []
 }
 },
 "pdf/41.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1114639,
+"size": 1091921,
 "scope": {
 "MRK": []
 }
 },
 "pdf/42.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1927310,
+"size": 1898706,
 "scope": {
 "LUK": []
 }
 },
 "pdf/43.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1495551,
+"size": 1488256,
 "scope": {
 "JHN": []
 }
 },
 "pdf/44.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1778729,
+"size": 1777770,
 "scope": {
 "ACT": []
 }
@@ -33997,7 +33997,7 @@
 },
 "pdf/46.content.pdf": {
 "mimeType": "application/pdf",
-"size": 736640,
+"size": 736045,
 "scope": {
 "1CO": []
 }
