@@ -6,7 +6,7 @@
 "aquifer_name": "Indian Revised Version (Gujarati)",
 "version": "1.1.0",
 "collection_title": "Indian Revised Version (Gujarati)",
-"short_name": "IRV",
+"short_name": "IRVGuj",
 "license_info": {
 "licenses": [
 {
@@ -41,7 +41,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-12-09T06:20:27.357178"
+"dateCreated": "2026-12-09T06:27:17.047031"
 },
 "idAuthorities": {
 "aquifer": {
@@ -55,7 +55,7 @@
 "primary": {
 "aquifer": {
 "IndianRevisedVersionGujarati": {
-"timestamp": "2026-12-09T06:20:27.357178"
+"timestamp": "2026-12-09T06:27:17.047031"
 }
 }
 },
@@ -64,7 +64,7 @@
 "en": "Indian Revised Version (Gujarati)"
 },
 "abbreviation": {
-"gu": "IRV"
+"gu": "IRVGuj"
 }
 },
 "languages": [
@@ -1629,7 +1629,7 @@
 },
 "json/02.content.json": {
 "mimeType": "text/json",
-"size": 717776,
+"size": 716565,
 "scope": {
 "EXO": [
 "નિર્ગમન 1:1",
@@ -2850,7 +2850,7 @@
 },
 "json/03.content.json": {
 "mimeType": "text/json",
-"size": 497713,
+"size": 497491,
 "scope": {
 "LEV": [
 "લેવી 1:1",
@@ -3717,7 +3717,7 @@
 },
 "json/04.content.json": {
 "mimeType": "text/json",
-"size": 710715,
+"size": 710499,
 "scope": {
 "NUM": [
 "ગણના 1:1",
@@ -5013,7 +5013,7 @@
 },
 "json/05.content.json": {
 "mimeType": "text/json",
-"size": 598027,
+"size": 597572,
 "scope": {
 "DEU": [
 "પુનર્નિયમ 1:1",
@@ -8183,7 +8183,7 @@
 },
 "json/10.content.json": {
 "mimeType": "text/json",
-"size": 440656,
+"size": 440451,
 "scope": {
 "2SA": [
 "2 શમુએલ 1:1",
@@ -8886,7 +8886,7 @@
 },
 "json/11.content.json": {
 "mimeType": "text/json",
-"size": 515876,
+"size": 515253,
 "scope": {
 "1KI": [
 "1 રાજાઓ 1:1",
@@ -9710,7 +9710,7 @@
 },
 "json/12.content.json": {
 "mimeType": "text/json",
-"size": 477392,
+"size": 476402,
 "scope": {
 "2KI": [
 "2 રાજાઓ 1:1",
@@ -10437,7 +10437,7 @@
 },
 "json/13.content.json": {
 "mimeType": "text/json",
-"size": 512641,
+"size": 512236,
 "scope": {
 "1CH": [
 "1 કાળવૃતાંત 1:1",
@@ -11387,7 +11387,7 @@
 },
 "json/14.content.json": {
 "mimeType": "text/json",
-"size": 557613,
+"size": 556277,
 "scope": {
 "2CH": [
 "2 કાળવૃતાંત 1:1",
@@ -12505,7 +12505,7 @@
 },
 "json/16.content.json": {
 "mimeType": "text/json",
-"size": 240551,
+"size": 240517,
 "scope": {
 "NEH": [
 "નહેમ્યા 1:1",
@@ -14172,7 +14172,7 @@
 },
 "json/19.content.json": {
 "mimeType": "text/json",
-"size": 1289661,
+"size": 1289578,
 "scope": {
 "PSA": [
 "ગીતશાસ્ત્ર 1:1",
@@ -18033,7 +18033,7 @@
 },
 "json/23.content.json": {
 "mimeType": "text/json",
-"size": 781649,
+"size": 781559,
 "scope": {
 "ISA": [
 "યશાયા 1:1",
@@ -19333,7 +19333,7 @@
 },
 "json/24.content.json": {
 "mimeType": "text/json",
-"size": 877124,
+"size": 876914,
 "scope": {
 "JER": [
 "યર્મિયા 1:1",
@@ -20867,7 +20867,7 @@
 },
 "json/26.content.json": {
 "mimeType": "text/json",
-"size": 784996,
+"size": 784907,
 "scope": {
 "EZK": [
 "હઝકિયેલ 1:1",
@@ -23659,7 +23659,7 @@
 },
 "json/40.content.json": {
 "mimeType": "text/json",
-"size": 584505,
+"size": 576835,
 "scope": {
 "MAT": [
 "માથ્થી 1:1",
@@ -24738,7 +24738,7 @@
 },
 "json/41.content.json": {
 "mimeType": "text/json",
-"size": 365690,
+"size": 359862,
 "scope": {
 "MRK": [
 "માર્ક 1:1",
@@ -25424,7 +25424,7 @@
 },
 "json/42.content.json": {
 "mimeType": "text/json",
-"size": 621637,
+"size": 614099,
 "scope": {
 "LUK": [
 "લૂક 1:1",
@@ -26583,7 +26583,7 @@
 },
 "json/43.content.json": {
 "mimeType": "text/json",
-"size": 477528,
+"size": 475509,
 "scope": {
 "JHN": [
 "યોહાન 1:1",
@@ -27470,7 +27470,7 @@
 },
 "json/44.content.json": {
 "mimeType": "text/json",
-"size": 613848,
+"size": 613694,
 "scope": {
 "ACT": [
 "પ્રેરિતોનાં કૃત્યો 1:1",
@@ -28926,7 +28926,7 @@
 },
 "json/46.content.json": {
 "mimeType": "text/json",
-"size": 254627,
+"size": 254498,
 "scope": {
 "1CO": [
 "કરિંથીઓને પહેલો પત્ર 1:1",
@@ -31832,924 +31832,924 @@
 ]
 }
 },
-"usfm/01GENIRV.SFM": {
+"usfm/01GENIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 487032,
 "scope": {
 "GEN": []
 }
 },
-"usx/01GENIRV.usx": {
+"usx/01GENIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 623623,
 "scope": {
 "GEN": []
 }
 },
-"usfm/02EXOIRV.SFM": {
+"usfm/02EXOIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 413105,
 "scope": {
 "EXO": []
 }
 },
-"usx/02EXOIRV.usx": {
+"usx/02EXOIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 519929,
 "scope": {
 "EXO": []
 }
 },
-"usfm/03LEVIRV.SFM": {
+"usfm/03LEVIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 289666,
 "scope": {
 "LEV": []
 }
 },
-"usx/03LEVIRV.usx": {
+"usx/03LEVIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 365032,
 "scope": {
 "LEV": []
 }
 },
-"usfm/04NUMIRV.SFM": {
+"usfm/04NUMIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 394983,
 "scope": {
 "NUM": []
 }
 },
-"usx/04NUMIRV.usx": {
+"usx/04NUMIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 509322,
 "scope": {
 "NUM": []
 }
 },
-"usfm/05DEUIRV.SFM": {
+"usfm/05DEUIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 351507,
 "scope": {
 "DEU": []
 }
 },
-"usx/05DEUIRV.usx": {
+"usx/05DEUIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 442450,
 "scope": {
 "DEU": []
 }
 },
-"usfm/06JOSIRV.SFM": {
+"usfm/06JOSIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 234062,
 "scope": {
 "JOS": []
 }
 },
-"usx/06JOSIRV.usx": {
+"usx/06JOSIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 290130,
 "scope": {
 "JOS": []
 }
 },
-"usfm/07JDGIRV.SFM": {
+"usfm/07JDGIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 243067,
 "scope": {
 "JDG": []
 }
 },
-"usx/07JDGIRV.usx": {
+"usx/07JDGIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 299750,
 "scope": {
 "JDG": []
 }
 },
-"usfm/08RUTIRV.SFM": {
+"usfm/08RUTIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 37326,
 "scope": {
 "RUT": []
 }
 },
-"usx/08RUTIRV.usx": {
+"usx/08RUTIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 45399,
 "scope": {
 "RUT": []
 }
 },
-"usfm/091SAIRV.SFM": {
+"usfm/091SAIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 315417,
 "scope": {
 "1SA": []
 }
 },
-"usx/091SAIRV.usx": {
+"usx/091SAIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 387268,
 "scope": {
 "1SA": []
 }
 },
-"usfm/102SAIRV.SFM": {
+"usfm/102SAIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 270017,
 "scope": {
 "2SA": []
 }
 },
-"usx/102SAIRV.usx": {
+"usx/102SAIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 334116,
 "scope": {
 "2SA": []
 }
 },
-"usfm/111KIIRV.SFM": {
+"usfm/111KIIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 312695,
 "scope": {
 "1KI": []
 }
 },
-"usx/111KIIRV.usx": {
+"usx/111KIIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 381631,
 "scope": {
 "1KI": []
 }
 },
-"usfm/122KIIRV.SFM": {
+"usfm/122KIIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 300615,
 "scope": {
 "2KI": []
 }
 },
-"usx/122KIIRV.usx": {
+"usx/122KIIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 364227,
 "scope": {
 "2KI": []
 }
 },
-"usfm/131CHIRV.SFM": {
+"usfm/131CHIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 266708,
 "scope": {
 "1CH": []
 }
 },
-"usx/131CHIRV.usx": {
+"usx/131CHIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 355238,
 "scope": {
 "1CH": []
 }
 },
-"usfm/142CHIRV.SFM": {
+"usfm/142CHIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 344122,
 "scope": {
 "2CH": []
 }
 },
-"usx/142CHIRV.usx": {
+"usx/142CHIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 415948,
 "scope": {
 "2CH": []
 }
 },
-"usfm/15EZRIRV.SFM": {
+"usfm/15EZRIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 93385,
 "scope": {
 "EZR": []
 }
 },
-"usx/15EZRIRV.usx": {
+"usx/15EZRIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 117253,
 "scope": {
 "EZR": []
 }
 },
-"usfm/16NEHIRV.SFM": {
+"usfm/16NEHIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 141164,
 "scope": {
 "NEH": []
 }
 },
-"usx/16NEHIRV.usx": {
+"usx/16NEHIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 176293,
 "scope": {
 "NEH": []
 }
 },
-"usfm/17ESTIRV.SFM": {
+"usfm/17ESTIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 77086,
 "scope": {
 "EST": []
 }
 },
-"usx/17ESTIRV.usx": {
+"usx/17ESTIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 92028,
 "scope": {
 "EST": []
 }
 },
-"usfm/18JOBIRV.SFM": {
+"usfm/18JOBIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 260236,
 "scope": {
 "JOB": []
 }
 },
-"usx/18JOBIRV.usx": {
+"usx/18JOBIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 408728,
 "scope": {
 "JOB": []
 }
 },
-"usfm/19PSAIRV.SFM": {
+"usfm/19PSAIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 627371,
 "scope": {
 "PSA": []
 }
 },
-"usx/19PSAIRV.usx": {
+"usx/19PSAIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 1004476,
 "scope": {
 "PSA": []
 }
 },
-"usfm/20PROIRV.SFM": {
+"usfm/20PROIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 213161,
 "scope": {
 "PRO": []
 }
 },
-"usx/20PROIRV.usx": {
+"usx/20PROIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 341625,
 "scope": {
 "PRO": []
 }
 },
-"usfm/21ECCIRV.SFM": {
+"usfm/21ECCIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 76578,
 "scope": {
 "ECC": []
 }
 },
-"usx/21ECCIRV.usx": {
+"usx/21ECCIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 107842,
 "scope": {
 "ECC": []
 }
 },
-"usfm/22SNGIRV.SFM": {
+"usfm/22SNGIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 41298,
 "scope": {
 "SNG": []
 }
 },
-"usx/22SNGIRV.usx": {
+"usx/22SNGIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 62711,
 "scope": {
 "SNG": []
 }
 },
-"usfm/23ISAIRV.SFM": {
+"usfm/23ISAIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 469905,
 "scope": {
 "ISA": []
 }
 },
-"usx/23ISAIRV.usx": {
+"usx/23ISAIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 643200,
 "scope": {
 "ISA": []
 }
 },
-"usfm/24JERIRV.SFM": {
+"usfm/24JERIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 532592,
 "scope": {
 "JER": []
 }
 },
-"usx/24JERIRV.usx": {
+"usx/24JERIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 675926,
 "scope": {
 "JER": []
 }
 },
-"usfm/25LAMIRV.SFM": {
+"usfm/25LAMIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 51341,
 "scope": {
 "LAM": []
 }
 },
-"usx/25LAMIRV.usx": {
+"usx/25LAMIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 71538,
 "scope": {
 "LAM": []
 }
 },
-"usfm/26EZKIRV.SFM": {
+"usfm/26EZKIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 461315,
 "scope": {
 "EZK": []
 }
 },
-"usx/26EZKIRV.usx": {
+"usx/26EZKIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 574581,
 "scope": {
 "EZK": []
 }
 },
-"usfm/27DANIRV.SFM": {
+"usfm/27DANIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 149917,
 "scope": {
 "DAN": []
 }
 },
-"usx/27DANIRV.usx": {
+"usx/27DANIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 182608,
 "scope": {
 "DAN": []
 }
 },
-"usfm/28HOSIRV.SFM": {
+"usfm/28HOSIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 78504,
 "scope": {
 "HOS": []
 }
 },
-"usx/28HOSIRV.usx": {
+"usx/28HOSIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 119179,
 "scope": {
 "HOS": []
 }
 },
-"usfm/29JOLIRV.SFM": {
+"usfm/29JOLIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 30435,
 "scope": {
 "JOL": []
 }
 },
-"usx/29JOLIRV.usx": {
+"usx/29JOLIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 46088,
 "scope": {
 "JOL": []
 }
 },
-"usfm/30AMOIRV.SFM": {
+"usfm/30AMOIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 59995,
 "scope": {
 "AMO": []
 }
 },
-"usx/30AMOIRV.usx": {
+"usx/30AMOIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 89805,
 "scope": {
 "AMO": []
 }
 },
-"usfm/31OBAIRV.SFM": {
+"usfm/31OBAIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 11694,
 "scope": {
 "OBA": []
 }
 },
-"usx/31OBAIRV.usx": {
+"usx/31OBAIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 14419,
 "scope": {
 "OBA": []
 }
 },
-"usfm/32JONIRV.SFM": {
+"usfm/32JONIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 21247,
 "scope": {
 "JON": []
 }
 },
-"usx/32JONIRV.usx": {
+"usx/32JONIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 27039,
 "scope": {
 "JON": []
 }
 },
-"usfm/33MICIRV.SFM": {
+"usfm/33MICIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 47152,
 "scope": {
 "MIC": []
 }
 },
-"usx/33MICIRV.usx": {
+"usx/33MICIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 70952,
 "scope": {
 "MIC": []
 }
 },
-"usfm/34NAMIRV.SFM": {
+"usfm/34NAMIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 21339,
 "scope": {
 "NAM": []
 }
 },
-"usx/34NAMIRV.usx": {
+"usx/34NAMIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 26605,
 "scope": {
 "NAM": []
 }
 },
-"usfm/35HABIRV.SFM": {
+"usfm/35HABIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 22647,
 "scope": {
 "HAB": []
 }
 },
-"usx/35HABIRV.usx": {
+"usx/35HABIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 30735,
 "scope": {
 "HAB": []
 }
 },
-"usfm/36ZEPIRV.SFM": {
+"usfm/36ZEPIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 24430,
 "scope": {
 "ZEP": []
 }
 },
-"usx/36ZEPIRV.usx": {
+"usx/36ZEPIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 33094,
 "scope": {
 "ZEP": []
 }
 },
-"usfm/37HAGIRV.SFM": {
+"usfm/37HAGIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 17572,
 "scope": {
 "HAG": []
 }
 },
-"usx/37HAGIRV.usx": {
+"usx/37HAGIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 22687,
 "scope": {
 "HAG": []
 }
 },
-"usfm/38ZECIRV.SFM": {
+"usfm/38ZECIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 81079,
 "scope": {
 "ZEC": []
 }
 },
-"usx/38ZECIRV.usx": {
+"usx/38ZECIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 104765,
 "scope": {
 "ZEC": []
 }
 },
-"usfm/39MALIRV.SFM": {
+"usfm/39MALIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 27249,
 "scope": {
 "MAL": []
 }
 },
-"usx/39MALIRV.usx": {
+"usx/39MALIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 32705,
 "scope": {
 "MAL": []
 }
 },
-"usfm/40MATIRV.SFM": {
+"usfm/40MATIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 328485,
 "scope": {
 "MAT": []
 }
 },
-"usx/40MATIRV.usx": {
+"usx/40MATIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 433065,
 "scope": {
 "MAT": []
 }
 },
-"usfm/41MRKIRV.SFM": {
+"usfm/41MRKIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 207336,
 "scope": {
 "MRK": []
 }
 },
-"usx/41MRKIRV.usx": {
+"usx/41MRKIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 270580,
 "scope": {
 "MRK": []
 }
 },
-"usfm/42LUKIRV.SFM": {
+"usfm/42LUKIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 352687,
 "scope": {
 "LUK": []
 }
 },
-"usx/42LUKIRV.usx": {
+"usx/42LUKIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 461045,
 "scope": {
 "LUK": []
 }
 },
-"usfm/43JHNIRV.SFM": {
+"usfm/43JHNIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 263763,
 "scope": {
 "JHN": []
 }
 },
-"usx/43JHNIRV.usx": {
+"usx/43JHNIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 343186,
 "scope": {
 "JHN": []
 }
 },
-"usfm/44ACTIRV.SFM": {
+"usfm/44ACTIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 324701,
 "scope": {
 "ACT": []
 }
 },
-"usx/44ACTIRV.usx": {
+"usx/44ACTIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 403147,
 "scope": {
 "ACT": []
 }
 },
-"usfm/45ROMIRV.SFM": {
+"usfm/45ROMIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 136527,
 "scope": {
 "ROM": []
 }
 },
-"usx/45ROMIRV.usx": {
+"usx/45ROMIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 173046,
 "scope": {
 "ROM": []
 }
 },
-"usfm/461COIRV.SFM": {
+"usfm/461COIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 130447,
 "scope": {
 "1CO": []
 }
 },
-"usx/461COIRV.usx": {
+"usx/461COIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 166508,
 "scope": {
 "1CO": []
 }
 },
-"usfm/472COIRV.SFM": {
+"usfm/472COIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 86350,
 "scope": {
 "2CO": []
 }
 },
-"usx/472COIRV.usx": {
+"usx/472COIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 108168,
 "scope": {
 "2CO": []
 }
 },
-"usfm/48GALIRV.SFM": {
+"usfm/48GALIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 47305,
 "scope": {
 "GAL": []
 }
 },
-"usx/48GALIRV.usx": {
+"usx/48GALIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 60001,
 "scope": {
 "GAL": []
 }
 },
-"usfm/49EPHIRV.SFM": {
+"usfm/49EPHIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 44815,
 "scope": {
 "EPH": []
 }
 },
-"usx/49EPHIRV.usx": {
+"usx/49EPHIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 57820,
 "scope": {
 "EPH": []
 }
 },
-"usfm/50PHPIRV.SFM": {
+"usfm/50PHPIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 34971,
 "scope": {
 "PHP": []
 }
 },
-"usx/50PHPIRV.usx": {
+"usx/50PHPIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 43941,
 "scope": {
 "PHP": []
 }
 },
-"usfm/51COLIRV.SFM": {
+"usfm/51COLIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 32983,
 "scope": {
 "COL": []
 }
 },
-"usx/51COLIRV.usx": {
+"usx/51COLIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 41348,
 "scope": {
 "COL": []
 }
 },
-"usfm/521THIRV.SFM": {
+"usfm/521THIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 29195,
 "scope": {
 "1TH": []
 }
 },
-"usx/521THIRV.usx": {
+"usx/521THIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 37049,
 "scope": {
 "1TH": []
 }
 },
-"usfm/532THIRV.SFM": {
+"usfm/532THIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 17471,
 "scope": {
 "2TH": []
 }
 },
-"usx/532THIRV.usx": {
+"usx/532THIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 22046,
 "scope": {
 "2TH": []
 }
 },
-"usfm/541TIIRV.SFM": {
+"usfm/541TIIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 35749,
 "scope": {
 "1TI": []
 }
 },
-"usx/541TIIRV.usx": {
+"usx/541TIIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 45533,
 "scope": {
 "1TI": []
 }
 },
-"usfm/552TIIRV.SFM": {
+"usfm/552TIIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 29838,
 "scope": {
 "2TI": []
 }
 },
-"usx/552TIIRV.usx": {
+"usx/552TIIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 36489,
 "scope": {
 "2TI": []
 }
 },
-"usfm/56TITIRV.SFM": {
+"usfm/56TITIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 17531,
 "scope": {
 "TIT": []
 }
 },
-"usx/56TITIRV.usx": {
+"usx/56TITIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 21689,
 "scope": {
 "TIT": []
 }
 },
-"usfm/57PHMIRV.SFM": {
+"usfm/57PHMIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 9647,
 "scope": {
 "PHM": []
 }
 },
-"usx/57PHMIRV.usx": {
+"usx/57PHMIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 12357,
 "scope": {
 "PHM": []
 }
 },
-"usfm/58HEBIRV.SFM": {
+"usfm/58HEBIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 101371,
 "scope": {
 "HEB": []
 }
 },
-"usx/58HEBIRV.usx": {
+"usx/58HEBIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 126650,
 "scope": {
 "HEB": []
 }
 },
-"usfm/59JASIRV.SFM": {
+"usfm/59JASIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 36958,
 "scope": {
 "JAS": []
 }
 },
-"usx/59JASIRV.usx": {
+"usx/59JASIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 46381,
 "scope": {
 "JAS": []
 }
 },
-"usfm/601PEIRV.SFM": {
+"usfm/601PEIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 37798,
 "scope": {
 "1PE": []
 }
 },
-"usx/601PEIRV.usx": {
+"usx/601PEIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 47067,
 "scope": {
 "1PE": []
 }
 },
-"usfm/612PEIRV.SFM": {
+"usfm/612PEIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 23919,
 "scope": {
 "2PE": []
 }
 },
-"usx/612PEIRV.usx": {
+"usx/612PEIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 29541,
 "scope": {
 "2PE": []
 }
 },
-"usfm/621JNIRV.SFM": {
+"usfm/621JNIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 36806,
 "scope": {
 "1JN": []
 }
 },
-"usx/621JNIRV.usx": {
+"usx/621JNIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 46077,
 "scope": {
 "1JN": []
 }
 },
-"usfm/632JNIRV.SFM": {
+"usfm/632JNIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 6713,
 "scope": {
 "2JN": []
 }
 },
-"usx/632JNIRV.usx": {
+"usx/632JNIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 8516,
 "scope": {
 "2JN": []
 }
 },
-"usfm/643JNIRV.SFM": {
+"usfm/643JNIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 8138,
 "scope": {
 "3JN": []
 }
 },
-"usx/643JNIRV.usx": {
+"usx/643JNIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 10121,
 "scope": {
 "3JN": []
 }
 },
-"usfm/65JUDIRV.SFM": {
+"usfm/65JUDIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 12830,
 "scope": {
 "JUD": []
 }
 },
-"usx/65JUDIRV.usx": {
+"usx/65JUDIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 15575,
 "scope": {
 "JUD": []
 }
 },
-"usfm/66REVIRV.SFM": {
+"usfm/66REVIRVGuj.SFM": {
 "mimeType": "text/plain",
 "size": 154896,
 "scope": {
 "REV": []
 }
 },
-"usx/66REVIRV.usx": {
+"usx/66REVIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 191340,
 "scope": {
@@ -43478,7 +43478,7 @@
 },
 "md/19.content.md": {
 "mimeType": "text/markdown",
-"size": 726345,
+"size": 726262,
 "scope": {
 "PSA": []
 }
@@ -43534,28 +43534,28 @@
 },
 "md/41.content.md": {
 "mimeType": "text/markdown",
-"size": 218098,
+"size": 211978,
 "scope": {
 "MRK": []
 }
 },
 "md/14.content.md": {
 "mimeType": "text/markdown",
-"size": 378277,
+"size": 376883,
 "scope": {
 "2CH": []
 }
 },
 "md/46.content.md": {
 "mimeType": "text/markdown",
-"size": 159527,
+"size": 159392,
 "scope": {
 "1CO": []
 }
 },
 "md/13.content.md": {
 "mimeType": "text/markdown",
-"size": 307020,
+"size": 306595,
 "scope": {
 "1CH": []
 }
@@ -43590,14 +43590,14 @@
 },
 "md/23.content.md": {
 "mimeType": "text/markdown",
-"size": 499329,
+"size": 499235,
 "scope": {
 "ISA": []
 }
 },
 "md/24.content.md": {
 "mimeType": "text/markdown",
-"size": 579049,
+"size": 578829,
 "scope": {
 "JER": []
 }
@@ -43653,7 +43653,7 @@
 },
 "md/12.content.md": {
 "mimeType": "text/markdown",
-"size": 320607,
+"size": 319569,
 "scope": {
 "2KI": []
 }
@@ -43674,14 +43674,14 @@
 },
 "md/40.content.md": {
 "mimeType": "text/markdown",
-"size": 350912,
+"size": 342884,
 "scope": {
 "MAT": []
 }
 },
 "md/26.content.md": {
 "mimeType": "text/markdown",
-"size": 506824,
+"size": 506731,
 "scope": {
 "EZK": []
 }
@@ -43730,7 +43730,7 @@
 },
 "md/05.content.md": {
 "mimeType": "text/markdown",
-"size": 388636,
+"size": 388161,
 "scope": {
 "DEU": []
 }
@@ -43744,14 +43744,14 @@
 },
 "md/02.content.md": {
 "mimeType": "text/markdown",
-"size": 452790,
+"size": 451525,
 "scope": {
 "EXO": []
 }
 },
 "md/42.content.md": {
 "mimeType": "text/markdown",
-"size": 370517,
+"size": 362627,
 "scope": {
 "LUK": []
 }
@@ -43772,7 +43772,7 @@
 },
 "md/10.content.md": {
 "mimeType": "text/markdown",
-"size": 289100,
+"size": 288885,
 "scope": {
 "2SA": []
 }
@@ -43814,35 +43814,35 @@
 },
 "md/11.content.md": {
 "mimeType": "text/markdown",
-"size": 337838,
+"size": 337185,
 "scope": {
 "1KI": []
 }
 },
 "md/44.content.md": {
 "mimeType": "text/markdown",
-"size": 393921,
+"size": 393759,
 "scope": {
 "ACT": []
 }
 },
 "md/16.content.md": {
 "mimeType": "text/markdown",
-"size": 152253,
+"size": 152217,
 "scope": {
 "NEH": []
 }
 },
 "md/43.content.md": {
 "mimeType": "text/markdown",
-"size": 285718,
+"size": 283605,
 "scope": {
 "JHN": []
 }
 },
 "md/03.content.md": {
 "mimeType": "text/markdown",
-"size": 310201,
+"size": 309967,
 "scope": {
 "LEV": []
 }
@@ -43856,7 +43856,7 @@
 },
 "md/04.content.md": {
 "mimeType": "text/markdown",
-"size": 429273,
+"size": 429047,
 "scope": {
 "NUM": []
 }
@@ -43919,28 +43919,28 @@
 },
 "docx/02.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 123853,
+"size": 123259,
 "scope": {
 "EXO": []
 }
 },
 "docx/03.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 93560,
+"size": 93460,
 "scope": {
 "LEV": []
 }
 },
 "docx/04.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 114303,
+"size": 114146,
 "scope": {
 "NUM": []
 }
 },
 "docx/05.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 112851,
+"size": 112549,
 "scope": {
 "DEU": []
 }
@@ -43975,35 +43975,35 @@
 },
 "docx/10.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 97664,
+"size": 97517,
 "scope": {
 "2SA": []
 }
 },
 "docx/11.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 103429,
+"size": 103098,
 "scope": {
 "1KI": []
 }
 },
 "docx/12.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 98920,
+"size": 98467,
 "scope": {
 "2KI": []
 }
 },
 "docx/13.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 96882,
+"size": 96628,
 "scope": {
 "1CH": []
 }
 },
 "docx/14.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 111734,
+"size": 111071,
 "scope": {
 "2CH": []
 }
@@ -44017,7 +44017,7 @@
 },
 "docx/16.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 71401,
+"size": 71369,
 "scope": {
 "NEH": []
 }
@@ -44038,7 +44038,7 @@
 },
 "docx/19.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 173205,
+"size": 173200,
 "scope": {
 "PSA": []
 }
@@ -44066,14 +44066,14 @@
 },
 "docx/23.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 144315,
+"size": 144248,
 "scope": {
 "ISA": []
 }
 },
 "docx/24.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 152079,
+"size": 151951,
 "scope": {
 "JER": []
 }
@@ -44087,7 +44087,7 @@
 },
 "docx/26.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 129832,
+"size": 129772,
 "scope": {
 "EZK": []
 }
@@ -44185,35 +44185,35 @@
 },
 "docx/40.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 108897,
+"size": 106106,
 "scope": {
 "MAT": []
 }
 },
 "docx/41.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 85161,
+"size": 83140,
 "scope": {
 "MRK": []
 }
 },
 "docx/42.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 116444,
+"size": 113761,
 "scope": {
 "LUK": []
 }
 },
 "docx/43.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 92843,
+"size": 92051,
 "scope": {
 "JHN": []
 }
 },
 "docx/44.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 112015,
+"size": 111879,
 "scope": {
 "ACT": []
 }
@@ -44227,7 +44227,7 @@
 },
 "docx/46.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 69471,
+"size": 69387,
 "scope": {
 "1CO": []
 }
@@ -44381,28 +44381,28 @@
 },
 "pdf/02.content.pdf": {
 "mimeType": "application/pdf",
-"size": 2195928,
+"size": 2189193,
 "scope": {
 "EXO": []
 }
 },
 "pdf/03.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1524695,
+"size": 1521776,
 "scope": {
 "LEV": []
 }
 },
 "pdf/04.content.pdf": {
 "mimeType": "application/pdf",
-"size": 2100224,
+"size": 2098849,
 "scope": {
 "NUM": []
 }
 },
 "pdf/05.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1872578,
+"size": 1870266,
 "scope": {
 "DEU": []
 }
@@ -44437,35 +44437,35 @@
 },
 "pdf/10.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1416093,
+"size": 1417244,
 "scope": {
 "2SA": []
 }
 },
 "pdf/11.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1624866,
+"size": 1628339,
 "scope": {
 "1KI": []
 }
 },
 "pdf/12.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1516593,
+"size": 1514847,
 "scope": {
 "2KI": []
 }
 },
 "pdf/13.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1421773,
+"size": 1415480,
 "scope": {
 "1CH": []
 }
 },
 "pdf/14.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1738830,
+"size": 1737738,
 "scope": {
 "2CH": []
 }
@@ -44479,7 +44479,7 @@
 },
 "pdf/16.content.pdf": {
 "mimeType": "application/pdf",
-"size": 723143,
+"size": 722707,
 "scope": {
 "NEH": []
 }
@@ -44500,7 +44500,7 @@
 },
 "pdf/19.content.pdf": {
 "mimeType": "application/pdf",
-"size": 3638394,
+"size": 3637997,
 "scope": {
 "PSA": []
 }
@@ -44528,14 +44528,14 @@
 },
 "pdf/23.content.pdf": {
 "mimeType": "application/pdf",
-"size": 2542889,
+"size": 2540423,
 "scope": {
 "ISA": []
 }
 },
 "pdf/24.content.pdf": {
 "mimeType": "application/pdf",
-"size": 2873324,
+"size": 2871490,
 "scope": {
 "JER": []
 }
@@ -44549,7 +44549,7 @@
 },
 "pdf/26.content.pdf": {
 "mimeType": "application/pdf",
-"size": 2467913,
+"size": 2467204,
 "scope": {
 "EZK": []
 }
@@ -44647,35 +44647,35 @@
 },
 "pdf/40.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1786682,
+"size": 1757328,
 "scope": {
 "MAT": []
 }
 },
 "pdf/41.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1120176,
+"size": 1097356,
 "scope": {
 "MRK": []
 }
 },
 "pdf/42.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1927033,
+"size": 1898821,
 "scope": {
 "LUK": []
 }
 },
 "pdf/43.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1498750,
+"size": 1491868,
 "scope": {
 "JHN": []
 }
 },
 "pdf/44.content.pdf": {
 "mimeType": "application/pdf",
-"size": 1797759,
+"size": 1796942,
 "scope": {
 "ACT": []
 }
@@ -44689,7 +44689,7 @@
 },
 "pdf/46.content.pdf": {
 "mimeType": "application/pdf",
-"size": 746150,
+"size": 745525,
 "scope": {
 "1CO": []
 }
