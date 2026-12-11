@@ -41,7 +41,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-12-11T07:35:01.890876"
+"dateCreated": "2026-12-11T10:45:52.763857"
 },
 "idAuthorities": {
 "aquifer": {
@@ -55,7 +55,7 @@
 "primary": {
 "aquifer": {
 "IndianRevisedVersionGujarati": {
-"timestamp": "2026-12-11T07:35:01.890876"
+"timestamp": "2026-12-11T10:45:52.763857"
 }
 }
 },
@@ -45301,6 +45301,9 @@
 "licenses": [
 {
 "url": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en"
 }
 ],
 "shortStatements": [
@@ -45313,6 +45316,11 @@
 "statement": "<p>ઇન્ડિયન રીવાઇઝ્ડ વર્ઝન ગુજરાતી © 2019 Bridge Connectivity Solutions Pvt. Ltd.",
 "mimetype": "text/html",
 "lang": "gu"
+},
+{
+"statement": "<p>Audio: © 2021 Davar Partners International. Licensed under CC BY-SA 4.0.</p>",
+"mimetype": "text/html",
+"lang": "en"
 }
 ]
 }
