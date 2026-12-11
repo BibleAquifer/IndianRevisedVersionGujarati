@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "",
 "resource_code": "IndianRevisedVersionGujarati",
-"date_created": "2026-12-09",
+"date_created": "2026-12-11",
 "language": "guj",
 "localizations": [],
 "order": "canonical",
@@ -41,7 +41,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-12-09T06:27:17.047031"
+"dateCreated": "2026-12-11T07:35:01.890876"
 },
 "idAuthorities": {
 "aquifer": {
@@ -55,7 +55,7 @@
 "primary": {
 "aquifer": {
 "IndianRevisedVersionGujarati": {
-"timestamp": "2026-12-09T06:27:17.047031"
+"timestamp": "2026-12-11T07:35:01.890876"
 }
 }
 },
@@ -32752,6 +32752,468 @@
 "usx/66REVIRVGuj.usx": {
 "mimeType": "application/xml",
 "size": 191340,
+"scope": {
+"REV": []
+}
+},
+"audio/01GENIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 303834,
+"scope": {
+"GEN": []
+}
+},
+"audio/02EXOIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 240494,
+"scope": {
+"EXO": []
+}
+},
+"audio/03LEVIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 169959,
+"scope": {
+"LEV": []
+}
+},
+"audio/04NUMIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 253593,
+"scope": {
+"NUM": []
+}
+},
+"audio/05DEUIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 190478,
+"scope": {
+"DEU": []
+}
+},
+"audio/06JOSIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 131028,
+"scope": {
+"JOS": []
+}
+},
+"audio/07JDGIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 122580,
+"scope": {
+"JDG": []
+}
+},
+"audio/08RUTIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 17226,
+"scope": {
+"RUT": []
+}
+},
+"audio/091SAIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 161686,
+"scope": {
+"1SA": []
+}
+},
+"audio/102SAIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 138053,
+"scope": {
+"2SA": []
+}
+},
+"audio/111KIIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 160393,
+"scope": {
+"1KI": []
+}
+},
+"audio/122KIIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 142824,
+"scope": {
+"2KI": []
+}
+},
+"audio/131CHIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 186060,
+"scope": {
+"1CH": []
+}
+},
+"audio/142CHIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 165236,
+"scope": {
+"2CH": []
+}
+},
+"audio/15EZRIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 55643,
+"scope": {
+"EZR": []
+}
+},
+"audio/16NEHIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 80325,
+"scope": {
+"NEH": []
+}
+},
+"audio/17ESTIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 34251,
+"scope": {
+"EST": []
+}
+},
+"audio/18JOBIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 213861,
+"scope": {
+"JOB": []
+}
+},
+"audio/19PSAIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 506473,
+"scope": {
+"PSA": []
+}
+},
+"audio/20PROIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 181586,
+"scope": {
+"PRO": []
+}
+},
+"audio/21ECCIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 45187,
+"scope": {
+"ECC": []
+}
+},
+"audio/22SNGIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 24286,
+"scope": {
+"SNG": []
+}
+},
+"audio/23ISAIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 262143,
+"scope": {
+"ISA": []
+}
+},
+"audio/24JERIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 272216,
+"scope": {
+"JER": []
+}
+},
+"audio/25LAMIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 30520,
+"scope": {
+"LAM": []
+}
+},
+"audio/26EZKIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 253806,
+"scope": {
+"EZK": []
+}
+},
+"audio/27DANIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 70737,
+"scope": {
+"DAN": []
+}
+},
+"audio/28HOSIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 40994,
+"scope": {
+"HOS": []
+}
+},
+"audio/29JOLIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 14705,
+"scope": {
+"JOL": []
+}
+},
+"audio/30AMOIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 30020,
+"scope": {
+"AMO": []
+}
+},
+"audio/31OBAIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 4371,
+"scope": {
+"OBA": []
+}
+},
+"audio/32JONIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 10233,
+"scope": {
+"JON": []
+}
+},
+"audio/33MICIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 21765,
+"scope": {
+"MIC": []
+}
+},
+"audio/34NAMIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 9791,
+"scope": {
+"NAM": []
+}
+},
+"audio/35HABIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 11492,
+"scope": {
+"HAB": []
+}
+},
+"audio/36ZEPIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 10925,
+"scope": {
+"ZEP": []
+}
+},
+"audio/37HAGIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 7837,
+"scope": {
+"HAG": []
+}
+},
+"audio/38ZECIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 43643,
+"scope": {
+"ZEC": []
+}
+},
+"audio/39MALIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 11559,
+"scope": {
+"MAL": []
+}
+},
+"audio/40MATIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 210450,
+"scope": {
+"MAT": []
+}
+},
+"audio/41MRKIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 132644,
+"scope": {
+"MRK": []
+}
+},
+"audio/42LUKIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 224441,
+"scope": {
+"LUK": []
+}
+},
+"audio/43JHNIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 172035,
+"scope": {
+"JHN": []
+}
+},
+"audio/44ACTIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 198038,
+"scope": {
+"ACT": []
+}
+},
+"audio/45ROMIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 86209,
+"scope": {
+"ROM": []
+}
+},
+"audio/461COIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 87023,
+"scope": {
+"1CO": []
+}
+},
+"audio/472COIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 52097,
+"scope": {
+"2CO": []
+}
+},
+"audio/48GALIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 29828,
+"scope": {
+"GAL": []
+}
+},
+"audio/49EPHIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 30962,
+"scope": {
+"EPH": []
+}
+},
+"audio/50PHPIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 20817,
+"scope": {
+"PHP": []
+}
+},
+"audio/51COLIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 19116,
+"scope": {
+"COL": []
+}
+},
+"audio/521THIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 18235,
+"scope": {
+"1TH": []
+}
+},
+"audio/532THIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 9791,
+"scope": {
+"2TH": []
+}
+},
+"audio/541TIIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 23024,
+"scope": {
+"1TI": []
+}
+},
+"audio/552TIIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 16848,
+"scope": {
+"2TI": []
+}
+},
+"audio/56TITIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 9602,
+"scope": {
+"TIT": []
+}
+},
+"audio/57PHMIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 5127,
+"scope": {
+"PHM": []
+}
+},
+"audio/58HEBIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 60838,
+"scope": {
+"HEB": []
+}
+},
+"audio/59JASIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 21826,
+"scope": {
+"JAS": []
+}
+},
+"audio/601PEIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 21259,
+"scope": {
+"1PE": []
+}
+},
+"audio/612PEIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 12437,
+"scope": {
+"2PE": []
+}
+},
+"audio/621JNIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 21259,
+"scope": {
+"1JN": []
+}
+},
+"audio/632JNIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 2859,
+"scope": {
+"2JN": []
+}
+},
+"audio/643JNIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 3237,
+"scope": {
+"3JN": []
+}
+},
+"audio/65JUDIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 5127,
+"scope": {
+"JUD": []
+}
+},
+"audio/66REVIRVGuj.timing.json": {
+"mimeType": "text/json",
+"size": 82502,
 "scope": {
 "REV": []
 }
